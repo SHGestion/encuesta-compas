@@ -118,10 +118,8 @@ const ENDPOINT = "https://script.google.com/macros/s/AKfycbxNYOMEk-Lo3bTQqr4Mlu3
 const ENCUESTAS = {
   linea: [
     {t:"Datos generales", q:[
-      {k:"servicio", l:"Servicio", o:["Desayuno","Almuerzo","Once","Cena"]},
-      {k:"area", l:"Área de trabajo", o:["Taller","Operaciones","Otra"]},
-      {k:"turno", l:"Turno", o:["Día","Noche"]},
-      {k:"frecuencia", l:"¿Con qué frecuencia utiliza el comedor?", o:["Todos los días","3–4 veces por semana","1–2 veces por semana","Ocasionalmente"]}
+      {k:"area", l:"Área de trabajo", o:["Operación","Mantenimiento","Administración"]},
+      {k:"frecuencia", l:"¿Con qué frecuencia almuerza en el comedor?", o:["4 a 5 veces por semana","2 a 3 veces por semana","Ocasionalmente"]}
     ]},
     {t:"Calidad de la alimentación", q:[
       {k:"sabor", l:"Sabor y sazón de las preparaciones", r:1},
@@ -135,7 +133,8 @@ const ENCUESTAS = {
     {t:"Menú y variedad", q:[
       {k:"variedad", l:"Variedad del menú durante la semana", r:1},
       {k:"minuta", l:"Cumplimiento de la minuta publicada", r:1},
-      {k:"opciones", l:"Opciones disponibles (alternativo, vegetariano, liviano)", r:1, na:1},
+      {k:"disponibilidad", l:"Disponibilidad de almuerzos a su llegada (encuentra todas las alternativas sin que se hayan agotado)", r:1},
+      {k:"opciones", l:"Disponibilidad de opciones (menú alternativo e hipocalórico)", r:1, na:1},
       {k:"nutricion", l:"Equilibrio y aporte nutricional percibido", r:1}
     ]},
     {t:"Atención y servicio", q:[
@@ -172,7 +171,7 @@ const ENCUESTAS = {
     {t:"Entrega y logística", q:[
       {k:"puntualidad", l:"Puntualidad de la entrega en el horario acordado", r:1},
       {k:"exactitud", l:"Exactitud del pedido (recibe la preparación que eligió)", r:1},
-      {k:"completo", l:"Pedido completo (ensalada, postre, pan, cubiertos, servilleta)", r:1},
+      {k:"completo", l:"Pedido completo (ensalada, postre, pan, servilleta)", r:1},
       {k:"repartidor", l:"Amabilidad y presentación de quien entrega", r:1},
       {k:"sistema_pedido", l:"Facilidad del sistema de pedido o elección de menú", r:1, na:1}
     ]},
@@ -192,7 +191,7 @@ const ENCUESTAS = {
     ]},
     {t:"Menú y variedad", q:[
       {k:"variedad", l:"Variedad del menú durante la semana", r:1},
-      {k:"opciones", l:"Opciones disponibles (alternativo, vegetariano, liviano)", r:1, na:1},
+      {k:"opciones", l:"Disponibilidad de opciones (menú alternativo e hipocalórico)", r:1, na:1},
       {k:"nutricion", l:"Equilibrio y aporte nutricional percibido", r:1}
     ]},
     {t:"Evaluación global", q:[
